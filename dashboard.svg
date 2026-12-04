@@ -1,129 +1,146 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="960" viewBox="0 0 880 960" role="img" aria-label="Siham Said Hassan - Full-Stack Software Engineer" xmlns:c2pa="http://c2pa.org/manifest">
-  <title>Siham Said Hassan - Full-Stack Software Engineer</title>
-  <defs>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#FB7185"/><stop offset="1" stop-color="#9F1239"/>
-    </linearGradient>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="630" viewBox="0 0 880 630" role="img" aria-label="Siham Said Hassan - Full-Stack Software Engineer" xmlns:c2pa="http://c2pa.org/manifest">
+<title>Siham Said Hassan - Full-Stack Software Engineer</title>
+<defs>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FB7185"/><stop offset="1" stop-color="#BE123C"/></linearGradient>
+  <linearGradient id="shineg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FB7185" stop-opacity="0"/><stop offset=".5" stop-color="#FB7185"/><stop offset="1" stop-color="#FB7185" stop-opacity="0"/></linearGradient>
+  <linearGradient id="gold" gradientUnits="userSpaceOnUse" x1="474" y1="0" x2="620" y2="0" spreadMethod="reflect">
+    <stop offset="0" stop-color="#FB7185"/><stop offset=".5" stop-color="#FFE4E6"/><stop offset="1" stop-color="#BE123C"/>
+    <animateTransform attributeName="gradientTransform" type="translate" from="-146 0" to="146 0" dur="3.5s" repeatCount="indefinite"/>
+  </linearGradient>
+  <clipPath id="clip0"><rect id="cp0" x="56" y="116" width="0" height="26"/></clipPath>
+    <clipPath id="clip1"><rect id="cp1" x="56" y="116" width="0" height="26"/></clipPath>
+    <clipPath id="clip2"><rect id="cp2" x="56" y="116" width="0" height="26"/></clipPath>
     <style>
-      text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
-      .mono{font-family:ui-monospace,SFMono-Regular,Consolas,'Courier New',monospace}
-      .card{fill:#161B22;stroke:#30363D;stroke-width:1}
-      .lbl{fill:#8B949E;font-size:11px;font-weight:600;letter-spacing:1.6px}
-      .pill{fill:#1C2128;stroke:#30363D}
-      .pt{fill:#E6EDF3;font-size:13px;font-weight:600;text-anchor:middle}
-      @keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
-      .dot{animation:pulse 2s ease-in-out infinite}
-    </style>
-  </defs>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,Consolas,'Courier New',monospace}
+.card{fill:#161B22;stroke:#30363D;stroke-width:1}
+.lbl{fill:#8B949E;font-size:11px;font-weight:600;letter-spacing:1.6px}
+.pill{fill:#1C2128;stroke:#30363D}
+.pt{fill:#E6EDF3;font-size:13px;font-weight:600;text-anchor:middle}
+.in{animation:up .9s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+.dot{animation:pulse 2s ease-in-out infinite}
+@keyframes blinkc{0%,49%{opacity:1}50%,100%{opacity:0}}
+.blink{animation:blinkc 1s steps(1) infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+.bob{animation:bob 3s ease-in-out infinite}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.08)}}
+.eye{transform-box:fill-box;transform-origin:center;animation:blink 4s infinite}
+@keyframes tapL{0%,100%{transform:translateY(0)}50%{transform:translateY(4px)}}
+.pawL{animation:tapL .5s ease-in-out infinite}
+.pawR{animation:tapL .5s ease-in-out infinite .25s}
+@keyframes glow{0%,100%{opacity:.55}50%{opacity:1}}
+.glow{animation:glow 2s ease-in-out infinite}
+@keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.25)}}
+.heart{transform-box:fill-box;transform-origin:center;animation:beat 1.4s ease-in-out infinite}
+@keyframes twinkle{0%,100%{opacity:.2;transform:scale(.7)}50%{opacity:1;transform:scale(1.15)}}
+.tw{transform-box:fill-box;transform-origin:center;animation:twinkle 2.4s ease-in-out infinite}
+@keyframes shine{0%{transform:translateX(0);opacity:0}10%,90%{opacity:1}100%{transform:translateX(640px);opacity:0}}
+.shine{animation:shine 4.5s ease-in-out infinite}
+@keyframes rise{0%{transform:translateY(0);opacity:0}20%{opacity:.28}100%{transform:translateY(-150px);opacity:0}}
+.sym{animation:rise 6s linear infinite;opacity:0}
+@keyframes sweep{0%,14%,100%{stroke:#30363D;fill:#1C2128}7%{stroke:#FB7185;fill:#2A1720}}
+.sw{animation:sweep 5s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+.fl{animation:float 3.2s ease-in-out infinite}
 
-  <rect width="880" height="960" rx="24" fill="#0D1117"/>
+@keyframes w0{0%,0.00%{width:0}0.01%{width:0;animation-timing-function:steps(30)}12.00%{width:252.0px}100%{width:252.0px}}
+@keyframes o0{0%,0.00%{opacity:0}0.01%{opacity:1}31.33%{opacity:1}33.33%{opacity:0}100%{opacity:0}}
+@keyframes c0{0%,0.00%{transform:translateX(0)}0.01%{transform:translateX(0);animation-timing-function:steps(30)}12.00%{transform:translateX(252.0px)}100%{transform:translateX(252.0px)}}
+#t0{animation:o0 15s linear infinite}
+#cp0{animation:w0 15s linear infinite}
+#cu0{animation:c0 15s linear infinite}
+@keyframes w1{0%,33.33%{width:0}33.34%{width:0;animation-timing-function:steps(37)}45.33%{width:310.8px}100%{width:310.8px}}
+@keyframes o1{0%,33.33%{opacity:0}33.34%{opacity:1}64.67%{opacity:1}66.67%{opacity:0}100%{opacity:0}}
+@keyframes c1{0%,33.33%{transform:translateX(0)}33.34%{transform:translateX(0);animation-timing-function:steps(37)}45.33%{transform:translateX(310.8px)}100%{transform:translateX(310.8px)}}
+#t1{animation:o1 15s linear infinite}
+#cp1{animation:w1 15s linear infinite}
+#cu1{animation:c1 15s linear infinite}
+@keyframes w2{0%,66.67%{width:0}66.68%{width:0;animation-timing-function:steps(31)}78.67%{width:260.4px}100%{width:260.4px}}
+@keyframes o2{0%,66.67%{opacity:0}66.68%{opacity:1}98.00%{opacity:1}100.00%{opacity:0}100%{opacity:0}}
+@keyframes c2{0%,66.67%{transform:translateX(0)}66.68%{transform:translateX(0);animation-timing-function:steps(31)}78.67%{transform:translateX(260.4px)}100%{transform:translateX(260.4px)}}
+#t2{animation:o2 15s linear infinite}
+#cp2{animation:w2 15s linear infinite}
+#cu2{animation:c2 15s linear infinite}
+</style>
+</defs>
+<rect width="880" height="630" rx="24" fill="#0D1117"/>
 
-  <!-- HEADER -->
+<!-- HEADER -->
+<g class="in" style="animation-delay:.05s">
   <rect class="card" x="20" y="20" width="840" height="190" rx="20"/>
-  <rect x="20" y="20" width="6" height="190" rx="3" fill="url(#accent)"/>
-  <!-- cute coding cat -->
-  <g transform="translate(745,112) scale(0.85)">
-    <text x="-92" y="-30" font-size="16" fill="#FB7185" opacity=".8">✦</text>
-    <text x="84" y="-44" font-size="12" fill="#FFE4E6" opacity=".7">✦</text>
-    <path d="M88 -6 c-6 -8 -18 -2 -10 8 l10 10 l10 -10 c8 -10 -4 -16 -10 -8z" fill="#9F1239" opacity=".85"/>
-    <!-- ears -->
-    <path d="M-42 -26 L-36 -66 L-10 -42Z" fill="#FFE4E6"/><path d="M-36 -34 L-33 -54 L-21 -42Z" fill="#9F1239"/>
-    <path d="M42 -26 L36 -66 L10 -42Z" fill="#FFE4E6"/><path d="M36 -34 L33 -54 L21 -42Z" fill="#9F1239"/>
-    <!-- head -->
-    <ellipse cx="0" cy="-6" rx="48" ry="39" fill="#FFE4E6"/>
-    <circle cx="-17" cy="-10" r="4.5" fill="#2b1b1b"/><circle cx="17" cy="-10" r="4.5" fill="#2b1b1b"/>
-    <circle cx="-15.5" cy="-11.5" r="1.4" fill="#fff"/><circle cx="18.5" cy="-11.5" r="1.4" fill="#fff"/>
-    <ellipse cx="-30" cy="2" rx="7" ry="4.5" fill="#FB7185" opacity=".5"/><ellipse cx="30" cy="2" rx="7" ry="4.5" fill="#FB7185" opacity=".5"/>
-    <path d="M-3 0 L3 0 L0 4Z" fill="#E11D48"/>
-    <path d="M-8 8 Q-4 12 0 7 Q4 12 8 8" stroke="#7a3b3b" stroke-width="1.8" fill="none" stroke-linecap="round"/>
-    <path d="M-42 -2 L-58 -6 M-42 4 L-58 6 M42 -2 L58 -6 M42 4 L58 6" stroke="#E5B8BD" stroke-width="1.5" stroke-linecap="round"/>
-    <!-- laptop -->
+  <rect class="shine" x="40" y="20" width="160" height="2" fill="url(#shineg)"/>
+  <text class="mono sym" style="animation-delay:0s" x="600" y="190" font-size="18" fill="#FB7185">&lt;/&gt;</text><text class="mono sym" style="animation-delay:1.6s" x="650" y="190" font-size="18" fill="#FB7185">{ }</text><text class="mono sym" style="animation-delay:3.1s" x="700" y="190" font-size="18" fill="#FB7185">;</text><text class="mono sym" style="animation-delay:4.4s" x="560" y="190" font-size="18" fill="#FB7185">=&gt;</text><text class="mono sym" style="animation-delay:2.4s" x="620" y="190" font-size="18" fill="#FB7185">[ ]</text>
+  <text x="56" y="76" font-size="38" font-weight="800" fill="#F0F6FC">Siham Said Hassan</text>
+  <text x="56" y="106" font-size="17" font-weight="600" fill="#FB7185">Full-Stack Software Engineer · MERN</text>
+  <g id="t0" opacity="0">
+    <text class="mono" x="56" y="135" font-size="14" textLength="252.0" lengthAdjust="spacing" clip-path="url(#clip0)"><tspan fill="#FB7185">&gt; </tspan><tspan fill="#C9D1D9">building MERN apps that ship</tspan></text>
+    <g class="blink"><rect id="cu0" x="56" y="121" width="8" height="18" fill="#FB7185"/></g>
+  </g>
+  <g id="t1" opacity="0">
+    <text class="mono" x="56" y="135" font-size="14" textLength="310.8" lengthAdjust="spacing" clip-path="url(#clip1)"><tspan fill="#FB7185">&gt; </tspan><tspan fill="#C9D1D9">React · Node · MongoDB · TypeScript</tspan></text>
+    <g class="blink"><rect id="cu1" x="56" y="121" width="8" height="18" fill="#FB7185"/></g>
+  </g>
+  <g id="t2" opacity="0">
+    <text class="mono" x="56" y="135" font-size="14" textLength="260.4" lengthAdjust="spacing" clip-path="url(#clip2)"><tspan fill="#FB7185">&gt; </tspan><tspan fill="#C9D1D9">now learning Next.js + NestJS</tspan></text>
+    <g class="blink"><rect id="cu2" x="56" y="121" width="8" height="18" fill="#FB7185"/></g>
+  </g>
+  <rect class="pill" x="56" y="158" width="132" height="30" rx="15"/><text class="pt" x="122" y="178" font-size="12">Intern @ Data C</text>
+  <rect class="pill" x="198" y="158" width="156" height="30" rx="15"/><text class="pt" x="276" y="178">React Fellow @ DEPI</text>
+  <rect x="364" y="158" width="150" height="30" rx="15" fill="#881337" opacity=".35" stroke="#9F1239"/>
+  <circle class="dot" cx="384" cy="173" r="4.5" fill="#3FB950"/><text x="396" y="178" font-size="13" font-weight="600" fill="#FFE4E6">Open to work</text>
+
+  <g transform="translate(745,102) scale(0.82)">
+    <path class="tw" d="M-92 -44 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z" fill="#FB7185"/>
+    <path class="tw" style="animation-delay:1s" d="M84 -58 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z" fill="#FFE4E6"/>
+    <path class="heart" d="M88 -6 c-6 -8 -18 -2 -10 8 l10 10 l10 -10 c8 -10 -4 -16 -10 -8z" fill="#9F1239"/>
+    <g class="bob">
+      <path d="M-42 -26 L-36 -66 L-10 -42Z" fill="#FFE4E6"/><path d="M-36 -34 L-33 -54 L-21 -42Z" fill="#9F1239"/>
+      <path d="M42 -26 L36 -66 L10 -42Z" fill="#FFE4E6"/><path d="M36 -34 L33 -54 L21 -42Z" fill="#9F1239"/>
+      <ellipse cx="0" cy="-6" rx="48" ry="39" fill="#FFE4E6"/>
+      <g class="eye"><circle cx="-17" cy="-10" r="4.5" fill="#2b1b1b"/><circle cx="-15.5" cy="-11.5" r="1.4" fill="#fff"/></g>
+      <g class="eye"><circle cx="17" cy="-10" r="4.5" fill="#2b1b1b"/><circle cx="18.5" cy="-11.5" r="1.4" fill="#fff"/></g>
+      <ellipse cx="-30" cy="2" rx="7" ry="4.5" fill="#FB7185" opacity=".5"/><ellipse cx="30" cy="2" rx="7" ry="4.5" fill="#FB7185" opacity=".5"/>
+      <path d="M-3 0 L3 0 L0 4Z" fill="#E11D48"/>
+      <path d="M-8 8 Q-4 12 0 7 Q4 12 8 8" stroke="#7a3b3b" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+      <path d="M-42 -2 L-58 -6 M-42 4 L-58 6 M42 -2 L58 -6 M42 4 L58 6" stroke="#E5B8BD" stroke-width="1.5" stroke-linecap="round"/>
+    </g>
     <rect x="-62" y="24" width="124" height="70" rx="9" fill="#21262D" stroke="#3D444D" stroke-width="1.5"/>
-    <text x="0" y="68" text-anchor="middle" class="mono" font-size="22" font-weight="700" fill="#FB7185">&lt;/&gt;</text>
+    <text class="mono glow" x="0" y="68" text-anchor="middle" font-size="22" font-weight="700" fill="#FB7185">&lt;/&gt;</text>
     <rect x="-74" y="94" width="148" height="8" rx="4" fill="#30363D"/>
-    <!-- paws -->
-    <ellipse cx="-28" cy="26" rx="12" ry="8" fill="#FFE4E6"/><ellipse cx="28" cy="26" rx="12" ry="8" fill="#FFE4E6"/>
+    <ellipse class="pawL" cx="-28" cy="26" rx="12" ry="8" fill="#FFE4E6"/><ellipse class="pawR" cx="28" cy="26" rx="12" ry="8" fill="#FFE4E6"/>
   </g>
+</g>
 
-  <text x="56" y="88" font-size="34" font-weight="800" fill="#F0F6FC">Siham Said Hassan</text>
-  <text x="56" y="118" font-size="16" font-weight="600" fill="#FB7185">Full-Stack Software Engineer  ·  MERN Stack</text>
-  <text x="56" y="146" font-size="14" fill="#8B949E">I turn ideas into fast, clean, production-ready web products.</text>
-  <rect x="56" y="162" width="258" height="30" rx="15" fill="#1C2128" stroke="#30363D"/>
-  <circle class="dot" cx="74" cy="177" r="5" fill="#3FB950"/>
-  <text x="88" y="182" font-size="12.5" font-weight="600" fill="#E6EDF3">Open to Junior Full-Stack roles</text>
-  <rect x="326" y="162" width="118" height="30" rx="15" fill="#881337" opacity=".35" stroke="#9F1239"/>
-  <text x="385" y="182" text-anchor="middle" font-size="12" font-weight="700" fill="#FFE4E6">CLASS OF 2026</text>
+<!-- QUOTE + ACHIEVEMENT -->
+<g class="in" style="animation-delay:.25s">
+  <rect class="card" x="20" y="230" width="410" height="120" rx="20"/>
+  <text x="44" y="296" font-size="60" font-weight="800" fill="#9F1239" opacity=".6">“</text>
+  <text x="84" y="285" font-size="18" font-weight="700" fill="#F0F6FC">Make it work, make it right,</text>
+  <text x="84" y="311" font-size="18" font-weight="700" fill="#FB7185">make it fast.</text>
+  <text x="406" y="334" text-anchor="end" font-size="12" fill="#8B949E">Kent Beck</text>
+</g>
+<g class="in" style="animation-delay:.4s">
+  <rect class="card" x="450" y="230" width="410" height="120" rx="20"/>
+  <text x="474" y="288" font-size="36" font-weight="800" fill="url(#gold)">1st Place</text>
+  <text x="474" y="314" font-size="14" font-weight="600" fill="#E6EDF3">2026 University Innovation Summit</text>
+  <text x="474" y="334" font-size="12" fill="#8B949E">B.Sc. Information Systems · Ain Shams · 2026</text>
+  <path class="tw" d="M815 270 l6 14 14 2 -11 10 3 14 -12 -7 -12 7 3 -14 -11 -10 14 -2z" fill="#FB7185"/>
+</g>
 
-  <!-- PHILOSOPHY -->
-  <rect class="card" x="20" y="230" width="410" height="150" rx="20"/>
-  <text class="lbl" x="44" y="260">ENGINEERING PHILOSOPHY</text>
-  <text x="44" y="322" font-size="64" font-weight="800" fill="#9F1239" opacity=".6">“</text>
-  <text x="90" y="308" font-size="19" font-weight="700" fill="#F0F6FC">Make it work,</text>
-  <text x="90" y="333" font-size="19" font-weight="700" fill="#F0F6FC">make it right,</text>
-  <text x="90" y="358" font-size="19" font-weight="700" fill="#FB7185">make it fast.</text>
-  <text x="406" y="362" text-anchor="end" font-size="12" fill="#8B949E">Kent Beck</text>
+<!-- TECH -->
+<g class="in" style="animation-delay:.55s">
+  <rect class="card" x="20" y="370" width="840" height="124" rx="20"/>
+  <text class="lbl" x="44" y="398">TECH STACK</text>
+  <rect class="pill sw" style="animation-delay:0.00s" x="44" y="410" width="70" height="32" rx="16"/><text class="pt" x="79.0" y="431">React</text><rect class="pill sw" style="animation-delay:0.35s" x="126" y="410" width="108" height="32" rx="16"/><text class="pt" x="180.0" y="431">TypeScript</text><rect class="pill sw" style="animation-delay:0.70s" x="246" y="410" width="108" height="32" rx="16"/><text class="pt" x="300.0" y="431">JavaScript</text><rect class="pill sw" style="animation-delay:1.05s" x="366" y="410" width="88" height="32" rx="16"/><text class="pt" x="410.0" y="431">Node.js</text><rect class="pill sw" style="animation-delay:1.40s" x="466" y="410" width="108" height="32" rx="16"/><text class="pt" x="520.0" y="431">Express.js</text>
+  <rect class="pill sw" style="animation-delay:1.75s" x="44" y="450" width="92" height="32" rx="16"/><text class="pt" x="90.0" y="471">MongoDB</text><rect class="pill sw" style="animation-delay:2.10s" x="148" y="450" width="76" height="32" rx="16"/><text class="pt" x="186.0" y="471">MySQL</text><rect class="pill sw" style="animation-delay:2.45s" x="236" y="450" width="84" height="32" rx="16"/><text class="pt" x="278.0" y="471">Docker</text><rect class="pill sw" style="animation-delay:2.80s" x="332" y="450" width="58" height="32" rx="16"/><text class="pt" x="361.0" y="471">Git</text><rect class="pill sw" style="animation-delay:3.15s" x="402" y="450" width="76" height="32" rx="16"/><text class="pt" x="440.0" y="471">Linux</text>
+</g>
 
-  <!-- SPOTLIGHT -->
-  <rect class="card" x="450" y="230" width="410" height="150" rx="20"/>
-  <text class="lbl" x="474" y="260">SPOTLIGHT</text>
-  <text x="474" y="318" font-size="42" font-weight="800" fill="url(#accent)">1st Place</text>
-  <text x="474" y="346" font-size="14" font-weight="600" fill="#E6EDF3">2026 University Innovation Summit</text>
-  <path d="M800 285 l7 15 16 2 -12 11 3 16 -14 -8 -14 8 3 -16 -12 -11 16 -2z" fill="#FB7185" opacity=".9"/>
-
-  <!-- TECH STACK -->
-  <rect class="card" x="20" y="400" width="840" height="130" rx="20"/>
-  <text class="lbl" x="44" y="430">TECH STACK</text>
-  <g>
-    <rect class="pill" x="44" y="440" width="66" height="30" rx="15"/><text class="pt" x="77" y="460">React</text>
-    <rect class="pill" x="122" y="440" width="103" height="30" rx="15"/><text class="pt" x="173" y="460">TypeScript</text>
-    <rect class="pill" x="237" y="440" width="103" height="30" rx="15"/><text class="pt" x="288" y="460">JavaScript</text>
-    <rect class="pill" x="352" y="440" width="81" height="30" rx="15"/><text class="pt" x="392" y="460">Node.js</text>
-    <rect class="pill" x="445" y="440" width="103" height="30" rx="15"/><text class="pt" x="496" y="460">Express.js</text>
-    <rect class="pill" x="44" y="480" width="81" height="30" rx="15"/><text class="pt" x="84" y="500">MongoDB</text>
-    <rect class="pill" x="137" y="480" width="66" height="30" rx="15"/><text class="pt" x="170" y="500">MySQL</text>
-    <rect class="pill" x="215" y="480" width="73" height="30" rx="15"/><text class="pt" x="251" y="500">Docker</text>
-    <rect class="pill" x="300" y="480" width="50" height="30" rx="15"/><text class="pt" x="325" y="500">Git</text>
-    <rect class="pill" x="362" y="480" width="66" height="30" rx="15"/><text class="pt" x="395" y="500">Linux</text>
-  </g>
-  <text x="836" y="500" text-anchor="end" class="mono" font-size="52" font-weight="700" fill="#9F1239" opacity=".25">{ }</text>
-
-  <!-- EXPERIENCE -->
-  <rect class="card" x="20" y="550" width="520" height="210" rx="20"/>
-  <text class="lbl" x="44" y="580">EXPERIENCE &amp; EDUCATION</text>
-  <line x1="52" y1="608" x2="52" y2="720" stroke="#30363D" stroke-width="2"/>
-  <circle cx="52" cy="608" r="6" fill="#FB7185"/>
-  <text x="72" y="613" font-size="15" font-weight="700" fill="#F0F6FC">Full-Stack &amp; Frontend Intern @ Data C</text>
-  <text x="72" y="632" font-size="12.5" fill="#8B949E">Agile Scrum · React · Directus</text>
-  <circle cx="52" cy="663" r="6" fill="#FB7185"/>
-  <text x="72" y="668" font-size="15" font-weight="700" fill="#F0F6FC">React Track Fellow @ DEPI</text>
-  <text x="72" y="687" font-size="12.5" fill="#8B949E">Digital Egypt Pioneers Initiative</text>
-  <circle cx="52" cy="718" r="6" fill="#9F1239"/>
-  <text x="72" y="723" font-size="15" font-weight="700" fill="#F0F6FC">B.Sc. Information Systems</text>
-  <text x="72" y="742" font-size="12.5" fill="#8B949E">Ain Shams University · 2026</text>
-
-  <!-- CURRENTLY -->
-  <rect class="card" x="560" y="550" width="300" height="210" rx="20"/>
-  <text class="lbl" x="584" y="580">CURRENTLY GRINDING</text>
-  <rect x="584" y="596" width="252" height="148" rx="12" fill="#0D1117" stroke="#30363D"/>
-  <circle cx="602" cy="612" r="4" fill="#FF5F56"/><circle cx="616" cy="612" r="4" fill="#FFBD2E"/><circle cx="630" cy="612" r="4" fill="#27C93F"/>
-  <text x="710" y="616" class="mono" font-size="10" fill="#8B949E">VS Code</text>
-  <text x="600" y="645" class="mono" font-size="12" fill="#FB7185">const</text>
-  <text x="640" y="645" class="mono" font-size="12" fill="#E6EDF3">next = [</text>
-  <text x="616" y="666" class="mono" font-size="12" fill="#FFE4E6">"Next.js",</text>
-  <text x="616" y="686" class="mono" font-size="12" fill="#FFE4E6">"NestJS",</text>
-  <text x="616" y="706" class="mono" font-size="12" fill="#FFE4E6">"Cloud + AI"</text>
-  <text x="600" y="726" class="mono" font-size="12" fill="#E6EDF3">];</text>
-
-  <!-- FEATURED BUILDS -->
-  <rect class="card" x="20" y="780" width="840" height="130" rx="20"/>
-  <text class="lbl" x="44" y="810">FEATURED BUILDS</text>
-  <g>
-    <rect class="pill" x="44" y="826" width="148" height="62" rx="14"/><text x="58" y="848" class="mono" font-size="11" fill="#FB7185">01</text><text x="58" y="873" font-size="15" font-weight="700" fill="#F0F6FC">Shipora</text>
-    <rect class="pill" x="205" y="826" width="148" height="62" rx="14"/><text x="219" y="848" class="mono" font-size="11" fill="#FB7185">02</text><text x="219" y="873" font-size="15" font-weight="700" fill="#F0F6FC">UniSwap</text>
-    <rect class="pill" x="366" y="826" width="148" height="62" rx="14"/><text x="380" y="848" class="mono" font-size="11" fill="#FB7185">03</text><text x="380" y="873" font-size="15" font-weight="700" fill="#F0F6FC">CineBook</text>
-    <rect class="pill" x="527" y="826" width="148" height="62" rx="14"/><text x="541" y="848" class="mono" font-size="11" fill="#FB7185">04</text><text x="541" y="873" font-size="15" font-weight="700" fill="#F0F6FC">Reporting Service</text>
-    <rect class="pill" x="688" y="826" width="148" height="62" rx="14"/><text x="702" y="848" class="mono" font-size="11" fill="#FB7185">05</text><text x="702" y="873" font-size="15" font-weight="700" fill="#F0F6FC">Voltix</text>
-  </g>
-
-  <text x="440" y="940" text-anchor="middle" class="mono" font-size="11" fill="#6E7681">github.com/SWESiham</text>
-<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpiZjhjZDg1MS1iODA5LTQwMjYtYjIxMS1kZjNlMGRjNmIwNjEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaPNRiQ8Qtg70XSeBT1YbqusAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpmZTYxYmQ5YS01NWRmLTQwMjMtOGRmZS0xZDRmMDY1YmIxMDlscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo+hEz0+Vj5XsCuG6po9E2ZQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggS5rg04JYFJKnp+vZJmjvUwgQ3vUKPgIwFTsCFTxKVtukZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaEFqCqeeeBt5eKRiOEsCtTIAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYILiln8s374xfmehKC/fIEqUnZY0UGxiJJjd+wEBjm8+qZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSZtZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmJmOGNkODUxLWI4MDktNDAyNi1iMjExLWRmM2UwZGM2YjA2MS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmFkMDcwOGFkLWM1NWUtNDg4ZS04ODJjLTFhZmY3MTRlNGJhMHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBLmuDTglgUkqen69kmaO9TCBDe9Qo+AjAVOwIVPEpW26JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggXNhjrEIINFIXiLGU+HeU6Jdohogv7P1giVqxsixaz9GiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggyDAn1MOhC64hEU1uiUQ7rs2/Jdmef3M/78wtfsLVNIt0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQF2gIoxY/tgCnq7UxW9g5jPLPJHprm8AbnFrzVYWcjcSUkLUuxgQ0KpcrwJQPsznUIGIgkwfp7/wwsQvaj/iDAM=</c2pa:manifest></metadata></svg>
+<!-- BUILDS -->
+<g class="in" style="animation-delay:.7s">
+  <rect class="card" x="20" y="510" width="840" height="100" rx="20"/>
+  <text class="lbl" x="44" y="536">FEATURED BUILDS</text>
+  <g class="fl" style="animation-delay:0.0s"><rect class="pill" x="44" y="548" width="128" height="38" rx="12"/><text class="pt" x="108.0" y="572">Shipora</text></g><g class="fl" style="animation-delay:0.4s"><rect class="pill" x="184" y="548" width="128" height="38" rx="12"/><text class="pt" x="248.0" y="572">UniSwap</text></g><g class="fl" style="animation-delay:0.8s"><rect class="pill" x="324" y="548" width="138" height="38" rx="12"/><text class="pt" x="393.0" y="572">CineBook</text></g><g class="fl" style="animation-delay:1.2s"><rect class="pill" x="474" y="548" width="184" height="38" rx="12"/><text class="pt" x="566.0" y="572">Reporting Service</text></g><g class="fl" style="animation-delay:1.6s"><rect class="pill" x="670" y="548" width="128" height="38" rx="12"/><text class="pt" x="734.0" y="572">Voltix</text></g>
+</g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTphZmVkNTgxOC05ZTQ5LTQ1ZWEtOWZhNy05Yzg0YjNlY2JlNjEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaGSil6EqtmQV7zaCQAckzRAAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo4ZmNjODUxOC0xZDViLTRmNmEtODhkMS1mMTg2NDk5MWZhNGVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo77cRqUV92hu4/x9dsBHqSAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggW9qeXJevCtYHdT6g/TSXwQ6hIbyzAMR2Ky5YaDu5jDGkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaD1/dwQZPZpkGlqOzLPYfmgAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYICyCqGESGSK4rMRW2kIKbZ5CtddumKqz2tkV6zDuFnpGZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTR7Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmFmZWQ1ODE4LTllNDktNDVlYS05ZmE3LTljODRiM2VjYmU2MS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmFlYmQxYmMyLTQxMTktNDFmMC1iZmY3LWRlM2UwYjhmYmZmMXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBb2p5cl68K1gd1PqD9NJfBDqEhvLMAxHYrLlhoO7mMMaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggJ8Wnqmx6RMX2/OLKPk10eqz1NMyVjKTjFxNNEAy87RqiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggoOpGuyyuDRKjiLPOFIpJDeNuW6HMaL/N8/aI0eqnyuJ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQHfJWq8gJjSP1HZWXjJlDYt1iRmSdTy0UmqGuoRNwRyEvfL3PMVAPibNrDo4M54Z7fJsVW49IfpOv5RRwf2zp/M=</c2pa:manifest></metadata></svg>
