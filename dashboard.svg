@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="960" viewBox="0 0 880 960" role="img" aria-label="Siham Said Hassan - Full-Stack Software Engineer" xmlns:c2pa="http://c2pa.org/manifest">
+  <title>Siham Said Hassan - Full-Stack Software Engineer</title>
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FB7185"/><stop offset="1" stop-color="#9F1239"/>
+    </linearGradient>
+    <style>
+      text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+      .mono{font-family:ui-monospace,SFMono-Regular,Consolas,'Courier New',monospace}
+      .card{fill:#161B22;stroke:#30363D;stroke-width:1}
+      .lbl{fill:#8B949E;font-size:11px;font-weight:600;letter-spacing:1.6px}
+      .pill{fill:#1C2128;stroke:#30363D}
+      .pt{fill:#E6EDF3;font-size:13px;font-weight:600;text-anchor:middle}
+      @keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+      .dot{animation:pulse 2s ease-in-out infinite}
+    </style>
+  </defs>
+
+  <rect width="880" height="960" rx="24" fill="#0D1117"/>
+
+  <!-- HEADER -->
+  <rect class="card" x="20" y="20" width="840" height="190" rx="20"/>
+  <rect x="20" y="20" width="6" height="190" rx="3" fill="url(#accent)"/>
+  <!-- cute coding cat -->
+  <g transform="translate(745,112) scale(0.85)">
+    <text x="-92" y="-30" font-size="16" fill="#FB7185" opacity=".8">✦</text>
+    <text x="84" y="-44" font-size="12" fill="#FFE4E6" opacity=".7">✦</text>
+    <path d="M88 -6 c-6 -8 -18 -2 -10 8 l10 10 l10 -10 c8 -10 -4 -16 -10 -8z" fill="#9F1239" opacity=".85"/>
+    <!-- ears -->
+    <path d="M-42 -26 L-36 -66 L-10 -42Z" fill="#FFE4E6"/><path d="M-36 -34 L-33 -54 L-21 -42Z" fill="#9F1239"/>
+    <path d="M42 -26 L36 -66 L10 -42Z" fill="#FFE4E6"/><path d="M36 -34 L33 -54 L21 -42Z" fill="#9F1239"/>
+    <!-- head -->
+    <ellipse cx="0" cy="-6" rx="48" ry="39" fill="#FFE4E6"/>
+    <circle cx="-17" cy="-10" r="4.5" fill="#2b1b1b"/><circle cx="17" cy="-10" r="4.5" fill="#2b1b1b"/>
+    <circle cx="-15.5" cy="-11.5" r="1.4" fill="#fff"/><circle cx="18.5" cy="-11.5" r="1.4" fill="#fff"/>
+    <ellipse cx="-30" cy="2" rx="7" ry="4.5" fill="#FB7185" opacity=".5"/><ellipse cx="30" cy="2" rx="7" ry="4.5" fill="#FB7185" opacity=".5"/>
+    <path d="M-3 0 L3 0 L0 4Z" fill="#E11D48"/>
+    <path d="M-8 8 Q-4 12 0 7 Q4 12 8 8" stroke="#7a3b3b" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+    <path d="M-42 -2 L-58 -6 M-42 4 L-58 6 M42 -2 L58 -6 M42 4 L58 6" stroke="#E5B8BD" stroke-width="1.5" stroke-linecap="round"/>
+    <!-- laptop -->
+    <rect x="-62" y="24" width="124" height="70" rx="9" fill="#21262D" stroke="#3D444D" stroke-width="1.5"/>
+    <text x="0" y="68" text-anchor="middle" class="mono" font-size="22" font-weight="700" fill="#FB7185">&lt;/&gt;</text>
+    <rect x="-74" y="94" width="148" height="8" rx="4" fill="#30363D"/>
+    <!-- paws -->
+    <ellipse cx="-28" cy="26" rx="12" ry="8" fill="#FFE4E6"/><ellipse cx="28" cy="26" rx="12" ry="8" fill="#FFE4E6"/>
+  </g>
+
+  <text x="56" y="88" font-size="34" font-weight="800" fill="#F0F6FC">Siham Said Hassan</text>
+  <text x="56" y="118" font-size="16" font-weight="600" fill="#FB7185">Full-Stack Software Engineer  ·  MERN Stack</text>
+  <text x="56" y="146" font-size="14" fill="#8B949E">I turn ideas into fast, clean, production-ready web products.</text>
+  <rect x="56" y="162" width="258" height="30" rx="15" fill="#1C2128" stroke="#30363D"/>
+  <circle class="dot" cx="74" cy="177" r="5" fill="#3FB950"/>
+  <text x="88" y="182" font-size="12.5" font-weight="600" fill="#E6EDF3">Open to Junior Full-Stack roles</text>
+  <rect x="326" y="162" width="118" height="30" rx="15" fill="#881337" opacity=".35" stroke="#9F1239"/>
+  <text x="385" y="182" text-anchor="middle" font-size="12" font-weight="700" fill="#FFE4E6">CLASS OF 2026</text>
+
+  <!-- PHILOSOPHY -->
+  <rect class="card" x="20" y="230" width="410" height="150" rx="20"/>
+  <text class="lbl" x="44" y="260">ENGINEERING PHILOSOPHY</text>
+  <text x="44" y="322" font-size="64" font-weight="800" fill="#9F1239" opacity=".6">“</text>
+  <text x="90" y="308" font-size="19" font-weight="700" fill="#F0F6FC">Make it work,</text>
+  <text x="90" y="333" font-size="19" font-weight="700" fill="#F0F6FC">make it right,</text>
+  <text x="90" y="358" font-size="19" font-weight="700" fill="#FB7185">make it fast.</text>
+  <text x="406" y="362" text-anchor="end" font-size="12" fill="#8B949E">Kent Beck</text>
+
+  <!-- SPOTLIGHT -->
+  <rect class="card" x="450" y="230" width="410" height="150" rx="20"/>
+  <text class="lbl" x="474" y="260">SPOTLIGHT</text>
+  <text x="474" y="318" font-size="42" font-weight="800" fill="url(#accent)">1st Place</text>
+  <text x="474" y="346" font-size="14" font-weight="600" fill="#E6EDF3">2026 University Innovation Summit</text>
+  <path d="M800 285 l7 15 16 2 -12 11 3 16 -14 -8 -14 8 3 -16 -12 -11 16 -2z" fill="#FB7185" opacity=".9"/>
+
+  <!-- TECH STACK -->
+  <rect class="card" x="20" y="400" width="840" height="130" rx="20"/>
+  <text class="lbl" x="44" y="430">TECH STACK</text>
+  <g>
+    <rect class="pill" x="44" y="440" width="66" height="30" rx="15"/><text class="pt" x="77" y="460">React</text>
+    <rect class="pill" x="122" y="440" width="103" height="30" rx="15"/><text class="pt" x="173" y="460">TypeScript</text>
+    <rect class="pill" x="237" y="440" width="103" height="30" rx="15"/><text class="pt" x="288" y="460">JavaScript</text>
+    <rect class="pill" x="352" y="440" width="81" height="30" rx="15"/><text class="pt" x="392" y="460">Node.js</text>
+    <rect class="pill" x="445" y="440" width="103" height="30" rx="15"/><text class="pt" x="496" y="460">Express.js</text>
+    <rect class="pill" x="44" y="480" width="81" height="30" rx="15"/><text class="pt" x="84" y="500">MongoDB</text>
+    <rect class="pill" x="137" y="480" width="66" height="30" rx="15"/><text class="pt" x="170" y="500">MySQL</text>
+    <rect class="pill" x="215" y="480" width="73" height="30" rx="15"/><text class="pt" x="251" y="500">Docker</text>
+    <rect class="pill" x="300" y="480" width="50" height="30" rx="15"/><text class="pt" x="325" y="500">Git</text>
+    <rect class="pill" x="362" y="480" width="66" height="30" rx="15"/><text class="pt" x="395" y="500">Linux</text>
+  </g>
+  <text x="836" y="500" text-anchor="end" class="mono" font-size="52" font-weight="700" fill="#9F1239" opacity=".25">{ }</text>
+
+  <!-- EXPERIENCE -->
+  <rect class="card" x="20" y="550" width="520" height="210" rx="20"/>
+  <text class="lbl" x="44" y="580">EXPERIENCE &amp; EDUCATION</text>
+  <line x1="52" y1="608" x2="52" y2="720" stroke="#30363D" stroke-width="2"/>
+  <circle cx="52" cy="608" r="6" fill="#FB7185"/>
+  <text x="72" y="613" font-size="15" font-weight="700" fill="#F0F6FC">Full-Stack &amp; Frontend Intern @ Data C</text>
+  <text x="72" y="632" font-size="12.5" fill="#8B949E">Agile Scrum · React · Directus</text>
+  <circle cx="52" cy="663" r="6" fill="#FB7185"/>
+  <text x="72" y="668" font-size="15" font-weight="700" fill="#F0F6FC">React Track Fellow @ DEPI</text>
+  <text x="72" y="687" font-size="12.5" fill="#8B949E">Digital Egypt Pioneers Initiative</text>
+  <circle cx="52" cy="718" r="6" fill="#9F1239"/>
+  <text x="72" y="723" font-size="15" font-weight="700" fill="#F0F6FC">B.Sc. Information Systems</text>
+  <text x="72" y="742" font-size="12.5" fill="#8B949E">Ain Shams University · 2026</text>
+
+  <!-- CURRENTLY -->
+  <rect class="card" x="560" y="550" width="300" height="210" rx="20"/>
+  <text class="lbl" x="584" y="580">CURRENTLY GRINDING</text>
+  <rect x="584" y="596" width="252" height="148" rx="12" fill="#0D1117" stroke="#30363D"/>
+  <circle cx="602" cy="612" r="4" fill="#FF5F56"/><circle cx="616" cy="612" r="4" fill="#FFBD2E"/><circle cx="630" cy="612" r="4" fill="#27C93F"/>
+  <text x="710" y="616" class="mono" font-size="10" fill="#8B949E">VS Code</text>
+  <text x="600" y="645" class="mono" font-size="12" fill="#FB7185">const</text>
+  <text x="640" y="645" class="mono" font-size="12" fill="#E6EDF3">next = [</text>
+  <text x="616" y="666" class="mono" font-size="12" fill="#FFE4E6">"Next.js",</text>
+  <text x="616" y="686" class="mono" font-size="12" fill="#FFE4E6">"NestJS",</text>
+  <text x="616" y="706" class="mono" font-size="12" fill="#FFE4E6">"Cloud + AI"</text>
+  <text x="600" y="726" class="mono" font-size="12" fill="#E6EDF3">];</text>
+
+  <!-- FEATURED BUILDS -->
+  <rect class="card" x="20" y="780" width="840" height="130" rx="20"/>
+  <text class="lbl" x="44" y="810">FEATURED BUILDS</text>
+  <g>
+    <rect class="pill" x="44" y="826" width="148" height="62" rx="14"/><text x="58" y="848" class="mono" font-size="11" fill="#FB7185">01</text><text x="58" y="873" font-size="15" font-weight="700" fill="#F0F6FC">Shipora</text>
+    <rect class="pill" x="205" y="826" width="148" height="62" rx="14"/><text x="219" y="848" class="mono" font-size="11" fill="#FB7185">02</text><text x="219" y="873" font-size="15" font-weight="700" fill="#F0F6FC">UniSwap</text>
+    <rect class="pill" x="366" y="826" width="148" height="62" rx="14"/><text x="380" y="848" class="mono" font-size="11" fill="#FB7185">03</text><text x="380" y="873" font-size="15" font-weight="700" fill="#F0F6FC">CineBook</text>
+    <rect class="pill" x="527" y="826" width="148" height="62" rx="14"/><text x="541" y="848" class="mono" font-size="11" fill="#FB7185">04</text><text x="541" y="873" font-size="15" font-weight="700" fill="#F0F6FC">Reporting Service</text>
+    <rect class="pill" x="688" y="826" width="148" height="62" rx="14"/><text x="702" y="848" class="mono" font-size="11" fill="#FB7185">05</text><text x="702" y="873" font-size="15" font-weight="700" fill="#F0F6FC">Voltix</text>
+  </g>
+
+  <text x="440" y="940" text-anchor="middle" class="mono" font-size="11" fill="#6E7681">github.com/SWESiham</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpiZjhjZDg1MS1iODA5LTQwMjYtYjIxMS1kZjNlMGRjNmIwNjEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaPNRiQ8Qtg70XSeBT1YbqusAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpmZTYxYmQ5YS01NWRmLTQwMjMtOGRmZS0xZDRmMDY1YmIxMDlscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo+hEz0+Vj5XsCuG6po9E2ZQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggS5rg04JYFJKnp+vZJmjvUwgQ3vUKPgIwFTsCFTxKVtukZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaEFqCqeeeBt5eKRiOEsCtTIAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYILiln8s374xfmehKC/fIEqUnZY0UGxiJJjd+wEBjm8+qZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSZtZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmJmOGNkODUxLWI4MDktNDAyNi1iMjExLWRmM2UwZGM2YjA2MS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmFkMDcwOGFkLWM1NWUtNDg4ZS04ODJjLTFhZmY3MTRlNGJhMHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBLmuDTglgUkqen69kmaO9TCBDe9Qo+AjAVOwIVPEpW26JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggXNhjrEIINFIXiLGU+HeU6Jdohogv7P1giVqxsixaz9GiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggyDAn1MOhC64hEU1uiUQ7rs2/Jdmef3M/78wtfsLVNIt0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQF2gIoxY/tgCnq7UxW9g5jPLPJHprm8AbnFrzVYWcjcSUkLUuxgQ0KpcrwJQPsznUIGIgkwfp7/wwsQvaj/iDAM=</c2pa:manifest></metadata></svg>
